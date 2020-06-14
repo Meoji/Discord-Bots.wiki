@@ -2,19 +2,19 @@
 
 *Money is one of the four biggest factors, so by any means necessary earn as much money as you can, and invest appropriately.*
 
-• [**Chores**](https://github.com/Meoji/Discord-Bot/wiki/Chores) *- Complete tasks/chores.*
+• [**Chores**](https://github.com/Meoji/Discord-Bots/wiki/Chores) *- Complete tasks/chores.*
 
-• [**Working**](https://github.com/Meoji/Discord-Bot/wiki/Work) *- Work at minimum wage.*
+• [**Working**](https://github.com/Meoji/Discord-Bots/wiki/Work) *- Work at minimum wage.*
 
-• [**Gambling**](https://github.com/Meoji/Discord-Bot/wiki/Gambling) *- Head to the casino and place some bets.*
+• [**Gambling**](https://github.com/Meoji/Discord-Bots/wiki/Gambling) *- Head to the casino and place some bets.*
 
-• [**Social Media**](https://github.com/Meoji/Discord-Bot/wiki/Social) *- Workout pays off, right?*
+• [**Social Media**](https://github.com/Meoji/Discord-Bots/wiki/Social) *- Workout pays off, right?*
 
-• [**Loans**](https://github.com/Meoji/Discord-Bot/wiki/Loads) *- Apply for a loan.*
+• [**Loans**](https://github.com/Meoji/Discord-Bots/wiki/Loads) *- Apply for a loan.*
 
-• [**Crime**](https://github.com/Meoji/Discord-Bot/wiki/Crime) *- Mug somebody, or pull a heist for a big score.*
+• [**Crime**](https://github.com/Meoji/Discord-Bots/wiki/Crime) *- Mug somebody, or pull a heist for a big score.*
 
-• [**Hooker**](https://github.com/Meoji/Discord-Bot/wiki/Prostitution) *- Become a prostitute for some quick cash.*
+• [**Hooker**](https://github.com/Meoji/Discord-Bots/wiki/Prostitution) *- Become a prostitute for some quick cash.*
 
 ---
 

@@ -12,7 +12,7 @@
 
 *Cooldown: 2 minutes*
 
-*Limit: 10 per day, 30 per in-game year*
+*Limit: 10 per day, 30 per week*
 
 *Requirements: Employment*
 
